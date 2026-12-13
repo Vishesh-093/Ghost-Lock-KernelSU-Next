@@ -1,5 +1,13 @@
 # Ghost Lock — KernelSU Next
 
+[![Release](https://img.shields.io/github/v/release/Vishesh-093/Ghost-Lock-KernelSU-Next?label=release&color=success)](https://github.com/Vishesh-093/Ghost-Lock-KernelSU-Next/releases/tag/GhostLock)
+[![KernelSU Next](https://img.shields.io/badge/KernelSU%20Next-3.4.2-blue)](https://github.com/Vishesh-093/Ghost-Lock-KernelSU-Next/releases/tag/GhostLock)
+[![Device](https://img.shields.io/badge/device-Galaxy%20S24%20Ultra%20(SM--S928B)-black)](#requirements)
+[![Firmware](https://img.shields.io/badge/firmware-S928BXXU5DZDP-lightgrey)](#requirements)
+[![License](https://img.shields.io/badge/license-MIT-green)](LICENSE)
+
+**One-tap root for the Galaxy S24 Ultra (SM-S928B) — no bootloader unlock, no custom kernel.**
+
 Ghost Lock is a one-tap root bootstrapper for the **Samsung Galaxy S24 Ultra (SM-S928B)** that bundles **KernelSU Next 3.4.2** with a kernel data-exploit payload, so you can gain root without unlocking the bootloader or flashing a custom kernel.
 
 > ⚠️ **Use at your own risk.** This project exploits a kernel vulnerability on a specific, locked-bootloader firmware build. It is intended for research, education, and advanced users who understand the risks of rooting a locked device. Rooting can trip Knox, break Samsung Pay/DRM, and void warranty protections.
